@@ -1,0 +1,50 @@
+[
+  {
+    "id": "faq_shipping_01",
+    "category": "Shipping",
+    "question": "What are your shipping options and delivery times?",
+    "answer": "We offer Standard Shipping (3-5 business days) for $4.99 and Express Shipping (1-2 business days) for $12.99. Orders over $50 qualify for free Standard Shipping."
+  },
+  {
+    "id": "faq_shipping_02",
+    "category": "Shipping",
+    "question": "Do you ship internationally?",
+    "answer": "Currently, we only ship within the United States and Canada. International shipping to other countries is not supported at this time."
+  },
+  {
+    "id": "faq_returns_01",
+    "category": "Returns & Refunds",
+    "question": "What is your return policy?",
+    "answer": "Customers can return eligible products within 30 days of delivery, provided the products are unused and in their original packaging."
+  },
+  {
+    "id": "faq_returns_02",
+    "category": "Returns & Refunds",
+    "question": "How long does a refund take to process?",
+    "answer": "Once we receive your returned item, your refund will be processed within 5-7 business days back to your original payment method."
+  },
+  {
+    "id": "faq_orders_01",
+    "category": "Orders",
+    "question": "Can I modify or cancel my order after placing it?",
+    "answer": "Orders can be modified or cancelled within 1 hour of placement through your account dashboard. After 1 hour, the order is sent to our warehouse and cannot be cancelled, but you can return it once received."
+  },
+  {
+    "id": "faq_warranty_01",
+    "category": "Warranty",
+    "question": "Do your products come with a warranty?",
+    "answer": "All hardware products include a 1-year limited manufacturer warranty covering hardware defects. Accidental damage and water damage are not covered."
+  },
+  {
+    "id": "faq_support_01",
+    "category": "Support",
+    "question": "How can I contact customer support?",
+    "answer": "Our customer support team is available Monday through Friday, 9:00 AM to 6:00 PM EST via email at support@techstore.com or phone at 1-800-555-0199."
+  },
+  {
+    "id": "faq_payment_01",
+    "category": "Payment",
+    "question": "What payment methods do you accept?",
+    "answer": "We accept Visa, MasterCard, American Express, PayPal, and Apple Pay. We do not accept cryptocurrency or cash on delivery."
+  }
+]
