@@ -1,5 +1,9 @@
 # 🛍️ Customer Support AI Assistant
 
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Streamlit%20Cloud-FF4B4B?logo=streamlit&logoColor=white)](https://techstore-support-ai.streamlit.app/)
+
+**🔗 Live Public Demo:** [https://techstore-support-ai.streamlit.app/](https://techstore-support-ai.streamlit.app/)
+
 A production-grade, grounded Customer Support AI Assistant built with Python, OpenAI Structured Outputs, and Streamlit. The assistant answers customer questions using an in-context verified FAQ dataset, enforces strict policy adherence, preserves multi-turn conversation context, and implements automated evaluation with pytest.
 
 ---
@@ -91,8 +95,8 @@ customer-support-ai/
 
 ```powershell
 # Clone the repository
-git clone https://github.com/your-username/customer-support-ai.git
-cd customer-support-ai
+git clone https://github.com/nivetha-2222/customer-support-AI-assistant.git
+cd customer-support-AI-assistant
 
 # Create and activate virtual environment
 python -m venv .venv
@@ -132,8 +136,24 @@ Your browser will open automatically at `http://localhost:8501`.
 ### 4. Run Automated Tests
 
 ```powershell
-pytest tests/test_assistant.py -v
+.\.venv\Scripts\python.exe -m pytest tests/test_assistant.py -v
 ```
+
+---
+
+## ☁️ Deployment (Streamlit Community Cloud)
+
+This application is deployed on **Streamlit Community Cloud** directly from the `main` branch (`app.py`):
+
+- **Live URL:** [https://techstore-support-ai.streamlit.app/](https://techstore-support-ai.streamlit.app/)
+- **Secrets Configuration:** Environment variables (`USE_MOCK_LLM`, `OPENAI_MODEL`, and optional `OPENAI_API_KEY`) are stored securely in Streamlit Cloud **Secrets** (never committed to GitHub).
+- **Zero-Cost Demo Mode:** Configured with `USE_MOCK_LLM = "true"` by default for reliable, zero-cost public demonstrations, with one-line toggling to live OpenAI (`gpt-4o-mini`) via Secrets.
+
+---
+
+## 📸 Screenshots
+
+> *Tip: Take a screenshot of your live chat UI, save it as `assets/demo.png`, and embed it here using `![TechStore AI Demo](assets/demo.png)`.*
 
 ---
 
